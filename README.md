@@ -14,6 +14,18 @@ Watch the full video:
 
 [YouTube Video – ESP32-S3 vs. Raspberry Pi Zero W](https://youtu.be/VFUmD_T6-2g)
 
+---
+
+### **PCB Design & Manufacturing**
+
+If you have a schematic but want to speed up the process of generating PCB files, you can try [JLCPCB Layout Service](https://jlcpcb.com/?from=MakerIO).
+
+Their professional engineers can turn your schematic into manufacturing-ready PCB files in as little as 3 working days. You can then use the completed PCB files to directly place an order for PCB fabrication or PCBA on JLCPCB.
+
+If you'd like to give this service a try, why not claim a \$90 Layout Service coupon first: [Claim your \$90 Coupon Center](https://jlcpcb.com/coupon-center?from=MakerIO_couponcenter)
+
+---
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
@@ -39,17 +51,6 @@ Both consoles feature a 2.8-inch ILI9341 TFT display, a MAX98357A I2S audio ampl
 
 The goal is to see how these two platforms compare in real-world use.
 
----
-
-### **PCB Design & Manufacturing**
-
-If you have a schematic but want to speed up the process of generating PCB files, you can try [JLCPCB Layout Service](https://jlcpcb.com/?from=MakerIO).
-
-Their professional engineers can turn your schematic into manufacturing-ready PCB files in as little as 3 working days. You can then use the completed PCB files to directly place an order for PCB fabrication or PCBA on JLCPCB.
-
-If you'd like to give this service a try, why not claim a \$90 Layout Service coupon first: [Claim your \$90 Coupon Center](https://jlcpcb.com/coupon-center?from=MakerIO_couponcenter)
-
----
 
 ## Hardware Specifications
 
