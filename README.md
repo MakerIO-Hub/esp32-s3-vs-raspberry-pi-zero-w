@@ -10,7 +10,7 @@ Which platform is better for a DIY retro gaming console? Let's find out!
 
 ## YOUTUBE Video 
 
-Watch the full comparison video:
+Watch the full video:
 
 [YouTube Video – ESP32-S3 vs. Raspberry Pi Zero W](https://youtu.be/VFUmD_T6-2g)
 
