@@ -8,6 +8,12 @@ In this project, I compare two retro game consoles I built using the **ESP32-S3*
 
 Which platform is better for a DIY retro gaming console? Let's find out!
 
+## YOUTUBE Video 
+
+Watch the full comparison video:
+
+[YouTube Video – ESP32-S3 vs. Raspberry Pi Zero W](https://youtu.be/VFUmD_T6-2g)
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
@@ -212,11 +218,6 @@ You can find the complete project files and guides in the repositories below.
 - **ESP32-S3 Retro Console:** [ESP32-S3 N16R8 Retro-Go Console](https://github.com/MakerIO-Hub/ESP32-S3-n16r8-Retro-Go-Console)
 - **Raspberry Pi Zero W Retro Console:** [RetroPie Handheld Console Guide](https://github.com/MakerIO-Hub/RetroPie-handheld-console-guide-for-Raspberry-Pi-Zero-W)
 
-## Video Demonstration
-
-Watch the full comparison video:
-
-[YouTube Video – ESP32-S3 vs. Raspberry Pi Zero W](YOUR_YOUTUBE_VIDEO_URL)
 
 ## About This Project
 
